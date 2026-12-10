@@ -15,3 +15,9 @@
 [submodule "kelpbio"]
 	path = kelpbio
 	url = https://github.com/HakaiInstitute/kelpbio
+[submodule "kelpbiodata"]
+	path = kelpbiodata
+	url = https://github.com/HakaiInstitute/kelpbiodata
+[submodule "kelpbioshiny"]
+	path = kelpbioshiny
+	url = https://github.com/HakaiInstitute/kelpbioshiny
